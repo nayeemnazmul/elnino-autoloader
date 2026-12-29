@@ -10,6 +10,18 @@ All notable changes to this project will be documented in this file.
   helper files, which entered through the upstream BreadJS/elnino repository.
   See `THIRD_PARTY_NOTICES.md`.
 
+## [v1.0.8] - 2026-12-29
+
+### Changed
+* Switched embedded ElNino frontend to nayeemnazmul/elnino fork with:
+  - Error handler safety (guards against undefined logger)
+  - Script loading robustness (document.body fallback)
+  - Multi-pass fuzzy fd-table reclaim for 14.40/14.42
+  - Mprotect slot fallback for NO_MPROTECT_ENTRY
+  - GPU cleanup on failure paths
+  - 128-byte on-screen kernel diagnostics
+* App identity: Title ID ELNA00002, name changed to "ElNino nayeemnazmul's Fork"
+
 ## [v1.0.7] - 2026-12-27
 
 ### Changed
