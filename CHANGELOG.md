@@ -85,7 +85,7 @@ All notable changes to this project will be documented in this file.
 * Switched the embedded payload from Payload Manager NG to the original
   Payload Manager v0.6.6, rebuilt with the PS5 Payload SDK (`dfcd88c`,
   firmware 1.00-14.42) and a minimal monochrome UI.
-* Installer asset renamed to `eymenhuda-elninoautoloader.elf`.
+* Installer asset renamed to `nayeemnazmul-elninoautoloader.elf`.
 
 ## [v1.0.2] - 2026-12-24
 
@@ -101,8 +101,8 @@ All notable changes to this project will be documented in this file.
 * Updated `frontend/elnino` with upstream ElNino 14.42 support by BreadJS
   (offsets `14.42.js`, boot/FontRanges `14.40 || 14.42` branches, commits
   `3a15add` and `d5c21ce`).
-* Branding: **ElNino eymenhuda's Fork** title, project logo icon, rewritten
-  README, installer asset named `eymenhuda-elninoautoloader.elf` and updated
+* Branding: **ElNino nayeemnazmul's Fork** title, project logo icon, rewritten
+  README, installer asset named `nayeemnazmul-elninoautoloader.elf` and updated
   release notes.
 
 ## [v1.0.0] - 2026-12-24
@@ -110,7 +110,7 @@ All notable changes to this project will be documented in this file.
 ### Added
 * Offline ElNino autoloader fork for PS5 firmware 14.00-14.42: the ElNino page
   is embedded in the installer ELF, cached by the PS5 browser (AppCache) and
-  installed as a homescreen app (title ID `ELNA00001`, process name `elna.elf`).
+  installed as a homescreen app (title ID `ELNA00002`, process name `elna.elf`).
 * Self-contained ElNino frontend under `frontend/elnino/` with its own
   WebKit/kernel chain, bundled `elfldr.elf`, firmware offsets and calibrations,
   and offline AppCache-safe script loading.

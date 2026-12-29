@@ -36,7 +36,7 @@ tools/build_elnino_page.py  Stages frontend/elnino -> build/autoloader
 tools/gen_embedded_autoload.py  Raw-DEFLATE compresses payloads/autoload.elf -> include/embedded_autoload.[ch]
 tools/gen_version.py      Writes include/wkali_version.h and assets/param.json
 tools/gen_file_registry.py  Builds compressed include/file_registry.[ch] from frontend/dist
-assets/param.json.template  Homescreen app metadata (title ID ELNA00001, deeplink to /app/index.html)
+assets/param.json.template  Homescreen app metadata (title ID ELNA00002, deeplink to /app/index.html)
 ```
 
 ## Installer flow
@@ -56,7 +56,7 @@ assets/param.json.template  Homescreen app metadata (title ID ELNA00001, deeplin
 4. When AppCache reports `cached` / `noupdate` / `updateready`, the installer page
    checks `/app/<version>/__complete__` equals the build version, then calls
    `/install`. The native helper creates/updates the homescreen app
-   **ElNino eymenhuda's Fork** (`ELNA00001`), the server stops and notifies.
+   **ElNino nayeemnazmul's Fork** (`ELNA00002`), the server stops and notifies.
    The page tells the user to reboot and launch the app from the homescreen.
 5. Other routes: `/version` (version + `X-User-Id`), `/logs?pos=` (native log
    tail for the installer page, `X-Log-Pos` header), `/clear-webkit-data`
@@ -148,7 +148,7 @@ Exploit reliability itself still requires PS5 hardware.
 
 Versioning: `WKAL_VERSION` in `include/wkali.h` is the base version;
 `tools/gen_version.py` produces `WKAL_FULL_VERSION`, build time and
-`assets/param.json` (app title `ElNino eymenhuda's Fork v<version>`). Bump
+`assets/param.json` (app title `ElNino nayeemnazmul's Fork v<version>`). Bump
 `WKAL_VERSION` when changing the cached frontend so WebKit AppCache refreshes.
 
 ## CI and release
@@ -162,9 +162,9 @@ dispatch:
 3. runs `make test`;
 4. builds `Dockerfile.sdk` with Docker Buildx and GitHub Actions layer cache;
 5. runs `make clean all` with `BUILD_TYPE=stable` inside the SDK image;
-6. uploads `installer.elf` as the `eymenhuda-elninoautoloader` artifact;
+6. uploads `installer.elf` as the `nayeemnazmul-elninoautoloader` artifact;
 7. on `main` (push or manual dispatch only), if `elnino-v<version>` does not
-   exist yet, copies the ELF to `eymenhuda-elninoautoloader.elf` and creates
+   exist yet, copies the ELF to `nayeemnazmul-elninoautoloader.elf` and creates
    the release with `tools/release_notes.py`, which extracts the matching
    `## [v<version>]` section from `CHANGELOG.md`.
 
