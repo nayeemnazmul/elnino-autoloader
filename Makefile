@@ -50,6 +50,7 @@ print-version:
 test:
 	$(PYTHON) tools/test_elnino_build.py
 	node tools/test_installer.js
+	@node -e "const fs=require('fs');const s=fs.statSync('frontend/elnino/src/native/boot.fast.js');const m=fs.statSync('frontend/elnino/src/native/boot.fast.min.js');if(m.mtimeMs<s.mtimeMs){console.error('boot.fast.min.js is older than boot.fast.js — re-minify with: npx esbuild frontend/elnino/src/native/boot.fast.js --minify --target=es2020 --outfile=frontend/elnino/src/native/boot.fast.min.js');process.exit(1)}else{console.log('boot.fast.min.js is up to date')}"
 
 # Run on Linux or in the SDK container; PS5 services are stubbed.
 test-native:
