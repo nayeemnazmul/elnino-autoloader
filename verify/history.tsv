@@ -1,0 +1,6 @@
+ts	id	event	commit	hash	note	result
+2026-12-30T10:34:40Z	waived-frontend-elnino-src-native-boot-fast-js	waive	a90f71a		no stateful logic in comment-only change	waived
+2026-12-30T10:34:40Z	waived-frontend-installer-page-index-html	waive	a90f71a		tagline text change only, no logic	waived
+2026-12-30T10:34:41Z	waived-readme-md	waive	a90f71a		documentation text only	waived
+2026-12-30T10:34:41Z	waived-makefile	waive	a90f71a		build check has no runtime state	waived
+2026-12-30T10:35:07Z	waived-frontend-elnino-src-native-boot-fast-min-js	waive	a90f71a		minified bundle — no logic to verify, generated from boot.fast.js	waived

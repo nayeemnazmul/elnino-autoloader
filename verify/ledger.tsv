@@ -1,0 +1,6 @@
+id	kind	property	covers	covers_hash	command	level	red	status	checked_at	commit	ran_hash
+waived-frontend-elnino-src-native-boot-fast-js	waived	no stateful logic in comment-only change	frontend/elnino/src/native/boot.fast.js	07d5459fbb67a961				waived	2026-12-30T10:34:40Z	a90f71a	
+waived-frontend-installer-page-index-html	waived	tagline text change only, no logic	frontend/installer-page/index.html	b447db92631b2b00				waived	2026-12-30T10:34:40Z	a90f71a	
+waived-readme-md	waived	documentation text only	README.md	17a752437fca6ff6				waived	2026-12-30T10:34:41Z	a90f71a	
+waived-makefile	waived	build check has no runtime state	Makefile	2ea76e01bd24b612				waived	2026-12-30T10:34:41Z	a90f71a	
+waived-frontend-elnino-src-native-boot-fast-min-js	waived	minified bundle — no logic to verify, generated from boot.fast.js	frontend/elnino/src/native/boot.fast.min.js	843f88283312c908				waived	2026-12-30T10:35:07Z	a90f71a	
