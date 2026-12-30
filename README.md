@@ -13,8 +13,8 @@ After the jailbreak succeeds and elfldr is listening on `127.0.0.1:9021`, the pa
 
 ## Download
 
-- Release page: [elnino-v1.0.7](https://github.com/nayeemnazmul/elnino-autoloader/releases/tag/elnino-v1.0.7)
-- Installer ELF: [`nayeemnazmul-elninoautoloader.elf`](https://github.com/nayeemnazmul/elnino-autoloader/releases/download/elnino-v1.0.7/nayeemnazmul-elninoautoloader.elf)
+- Release page: [elnino-v1.0.8](https://github.com/nayeemnazmul/elnino-autoloader/releases/tag/elnino-v1.0.8)
+- Installer ELF: [`nayeemnazmul-elninoautoloader.elf`](https://github.com/nayeemnazmul/elnino-autoloader/releases/download/elnino-v1.0.8/nayeemnazmul-elninoautoloader.elf)
 
 ## Features
 
@@ -76,6 +76,7 @@ ElNino's own timing/tuning switches are also documented in the [ElNino fork READ
 
 ## What changed from upstream ps5-webkit-autoloader
 
+- **v1.0.8:** rebranded to nayeemnazmul's Fork with error handler safety (guards against undefined logger), script-load robustness (document.body fallback), mprotect slot fallback for `NO_MPROTECT_ENTRY`, GPU cleanup on failure paths (closes `/dev/gc` to prevent system crash on next app launch), and updated frontend branding. App identity: Title ID `ELNA00002`, name "ElNino nayeemnazmul's Fork".
 - **v1.0.7:** synced with the latest ElNino fork optimizations: parallel ordered script loading, minified `boot.fast.min.js` default boot (only the minified boot is embedded in the installer), inlined boot helpers with retired `rop.js`/`call.js`/`arena.js`/`userland.js` loads removed, detailed phase timing marks and `[time]` counters, the proven v1.0.6-safe wait/yield defaults kept (`wait=1`, `copywait=1`, `spin=2`, FontRanges yield/stage `10 ms`; faster values remain opt-in via URL overrides after `P12FD_PIPE_FP_BAD`/`P12FD_UCRED_MISMATCH` showed the 0/2 ms and 3 ms tuning was unstable), and opt-in elfldr ready-poll diagnostic (`?readypoll=1`; the fixed 500 ms handoff delay remains the default for the offline AppCache app); frontend version bumped to 1.0.7.
 - **v1.0.6:** compact autoloader UI (smaller rem-based scale, smaller logo/title/credits, tighter padding) and a log panel that fills the screen; installer page restyled to match (black monochrome theme, monospace font, console-style status/log panel and repair dialog); install-complete instructions highlighted in a bordered banner; frontend version bumped so AppCache refreshes.
 - **v1.0.5:** faster ElNino jailbreak (tighter kernel/FontRanges waits, URL-tunable timing), opt-in live probe/timing logging (`?livedetail=1`), and 500 ms elfldr handoff delay.
