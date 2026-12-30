@@ -1,4 +1,4 @@
-// Fast path: original boot is preserved in boot.original.js.
+// Fast path: minified into boot.fast.min.js; dev sources in src/native/.
 // Set PS5_FAST_BOOT so shared helpers can skip diagnostic-only work.
 window.__PS5_FAST_BOOT = true;
 
