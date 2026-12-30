@@ -10,6 +10,19 @@ All notable changes to this project will be documented in this file.
   helper files, which entered through the upstream BreadJS/elnino repository.
   See `THIRD_PARTY_NOTICES.md`.
 
+## [v1.0.9] - 2026-12-30
+
+### Fixed
+* Installer page tagline synced with main ElNino page ("Error handling, 14.42 fixes & GPU cleanup")
+* README v1.0.8 section now lists all features (multi-pass fuzzy fd-table reclaim, 128-byte kernel diagnostics)
+* `boot.fast.js` header comment no longer references unstaged `boot.original.js`
+
+### Added
+* `make test` now catches stale `boot.fast.min.js` (fails when minified file is older than source)
+
+### Changed
+* Regenerated `boot.fast.min.js` with esbuild 0.28.2
+
 ## [v1.0.8] - 2026-12-29
 
 ### Changed
